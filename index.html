@@ -1429,7 +1429,7 @@
   }
 ]`;
 
-    const STORAGE_KEY = "jheimyd_liquid_glass_profiles_v1-tabs-v2";
+    /* Tab order: 1 @Jheimyd, 2 @foodhubrd, 3 @lavicaofficialrd, then by followers. */     DEFAULT_PROFILES.lavicaofficialrd = {       "id": "lavicaofficialrd",       "label": "@lavicaofficialrd",       "name": "La Viva Official",       "handle": "@lavicaofficialrd",       "bio": "Love exist · Instagram @lavicaofficialrd.",       "avatar": "",       "links": [         {           "id": "ig-lavicaofficialrd",           "platform": "Instagram",           "handle": "@lavicaofficialrd",           "url": "https://www.instagram.com/lavicaofficialrd/",           "icon": "instagram",           "description": "La Viva Official · Instagram",           "featured": true,           "thumb": "",           "pinned": true,           "deepLink": "",           "androidPackage": ""         }       ]     };     const TAB_ORDER = ["jheimyd", "foodhubrd", "lavicaofficialrd", "claymotion1", "cosasdeconcienciauniversal", "sendero", "globales", "perreoanden", "rebote2am"];     const ORDERED_PROFILES = {};     TAB_ORDER.forEach(function (id) { if (DEFAULT_PROFILES[id]) ORDERED_PROFILES[id] = DEFAULT_PROFILES[id]; });     Object.keys(DEFAULT_PROFILES).forEach(function (id) { if (!ORDERED_PROFILES[id]) ORDERED_PROFILES[id] = DEFAULT_PROFILES[id]; });     Object.keys(DEFAULT_PROFILES).forEach(function (id) { delete DEFAULT_PROFILES[id]; });     Object.assign(DEFAULT_PROFILES, ORDERED_PROFILES);      const STORAGE_KEY = "jheimyd_liquid_glass_profiles_v1-tabs-v3";
 
     /* Estado en memoria */
     let PROFILES = loadProfiles();
