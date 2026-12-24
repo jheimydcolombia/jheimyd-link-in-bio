@@ -4,7 +4,7 @@
     "label": "Principal",
     "name": "Jheimyd",
     "handle": "@Jheimyd",
-    "bio": "Música, visuales y proyectos digitales.",
+    "bio": "Hub @Jheimyd · música, proyectos y marcas globales.",
     "avatar": "",
     "orbs": [
       "radial-gradient(circle, #ff3cac 0%, #784ba0 55%, transparent 75%)",
@@ -13,59 +13,175 @@
     ],
     "links": [
       {
-        "id": "ig-main",
+        "id": "ig-jheimyd",
         "platform": "Instagram",
         "handle": "@Jheimyd",
+        "url": "https://www.instagram.com/Jheimyd/",
         "icon": "instagram",
-        "url": "https://instagram.com/Jheimyd",
-        "deepLink": "instagram://user?username=Jheimyd",
-        "androidPackage": "com.instagram.android",
-        "thumb": "",
-        "pinned": true
+        "description": "Hub principal · Instagram",
+        "featured": true
       },
       {
-        "id": "yt-main",
+        "id": "yt-jheimyd",
         "platform": "YouTube",
         "handle": "@Jheimyd",
+        "url": "https://www.youtube.com/@Jheimyd",
         "icon": "youtube",
-        "url": "https://youtube.com/@Jheimyd",
-        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
-        "androidPackage": "com.google.android.youtube",
-        "thumb": "",
-        "pinned": false
+        "description": "Hub principal · YouTube",
+        "featured": false
       },
       {
-        "id": "sp-main",
+        "id": "spotify-jheimyd",
         "platform": "Spotify",
         "handle": "@Jheimyd",
-        "icon": "spotify",
         "url": "https://open.spotify.com/search/Jheimyd",
-        "deepLink": "spotify:search:Jheimyd",
-        "androidPackage": "com.spotify.music",
-        "thumb": "",
-        "pinned": false
+        "icon": "spotify",
+        "description": "Hub principal · Spotify",
+        "featured": false
       },
       {
-        "id": "sc-main",
+        "id": "soundcloud-jheimyd",
         "platform": "SoundCloud",
         "handle": "@Jheimyd",
-        "icon": "soundcloud",
         "url": "https://soundcloud.com/jheimyd",
-        "deepLink": "soundcloud://users:jheimyd",
-        "androidPackage": "com.soundcloud.android",
-        "thumb": "",
-        "pinned": false
+        "icon": "soundcloud",
+        "description": "Hub principal · SoundCloud",
+        "featured": false
       },
       {
-        "id": "tt-main",
+        "id": "tiktok-jheimyd",
         "platform": "TikTok",
         "handle": "@Jheimyd",
+        "url": "https://www.tiktok.com/@jheimyd",
         "icon": "tiktok",
-        "url": "https://www.tiktok.com/@Jheimyd",
-        "deepLink": "snssdk1233://user/profile/@Jheimyd",
-        "androidPackage": "com.zhiliaoapp.musically",
-        "thumb": "",
-        "pinned": false
+        "description": "Hub principal · TikTok",
+        "featured": false
+      },
+      {
+        "id": "ig-perreoanden",
+        "platform": "Instagram",
+        "handle": "@perreoanden",
+        "url": "https://www.instagram.com/perreoanden/",
+        "icon": "instagram",
+        "description": "Música · Instagram",
+        "featured": false
+      },
+      {
+        "id": "ig-rebote2am",
+        "platform": "Instagram",
+        "handle": "@rebote2am",
+        "url": "https://www.instagram.com/rebote2am/",
+        "icon": "instagram",
+        "description": "Música · Instagram",
+        "featured": false
+      },
+      {
+        "id": "ig-foodhubrd",
+        "platform": "Instagram",
+        "handle": "@foodhubrd",
+        "url": "https://www.instagram.com/foodhubrd/",
+        "icon": "instagram",
+        "description": "Proyectos · FoodHub RD",
+        "featured": false
+      },
+      {
+        "id": "ig-claymotion1",
+        "platform": "Instagram",
+        "handle": "@claymotion1",
+        "url": "https://www.instagram.com/claymotion1/",
+        "icon": "instagram",
+        "description": "Proyectos · Capilar Pro",
+        "featured": false
+      },
+      {
+        "id": "ig-cosasdeconcienciauniversal",
+        "platform": "Instagram",
+        "handle": "@cosasdeconcienciauniversal",
+        "url": "https://www.instagram.com/cosasdeconcienciauniversal/",
+        "icon": "instagram",
+        "description": "Proyectos · conCiencia",
+        "featured": false
+      },
+      {
+        "id": "yt-elsenderointerior-i8b",
+        "platform": "YouTube",
+        "handle": "@ElSenderoInterior-i8b",
+        "url": "https://www.youtube.com/@ElSenderoInterior-i8b",
+        "icon": "youtube",
+        "description": "Proyectos · Sendero",
+        "featured": false
+      },
+      {
+        "id": "yt-menteenpracticayt",
+        "platform": "YouTube",
+        "handle": "@MenteEnPracticaYT",
+        "url": "https://www.youtube.com/@MenteEnPracticaYT",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-jacobogrimberyt",
+        "platform": "YouTube",
+        "handle": "@JacoboGrimberYT",
+        "url": "https://www.youtube.com/@JacoboGrimberYT",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-saborcallejeroglobal",
+        "platform": "YouTube",
+        "handle": "@SaborCallejeroGlobal",
+        "url": "https://www.youtube.com/@SaborCallejeroGlobal",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-dinerorealglobal",
+        "platform": "YouTube",
+        "handle": "@DineroRealGlobal",
+        "url": "https://www.youtube.com/@DineroRealGlobal",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "tiktok-bestvids431",
+        "platform": "TikTok",
+        "handle": "@bestvids431",
+        "url": "https://www.tiktok.com/@bestvids431",
+        "icon": "tiktok",
+        "description": "TikTok · marca global",
+        "featured": false
+      },
+      {
+        "id": "gmail-jheimyd",
+        "platform": "Gmail",
+        "handle": "@Jheimyd",
+        "url": "mailto:jheimydcolombia@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · hub principal",
+        "featured": false
+      },
+      {
+        "id": "gmail-perreoanden",
+        "platform": "Gmail",
+        "handle": "@perreoanden",
+        "url": "mailto:jheimyd2@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · música",
+        "featured": false
+      },
+      {
+        "id": "gmail-foodhubrd",
+        "platform": "Gmail",
+        "handle": "@foodhubrd",
+        "url": "mailto:jheimydfoodhub@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · proyectos",
+        "featured": false
       }
     ]
   },
@@ -83,59 +199,85 @@
     ],
     "links": [
       {
-        "id": "ig-music",
+        "id": "ig-jheimyd",
         "platform": "Instagram",
         "handle": "@Jheimyd",
+        "url": "https://www.instagram.com/Jheimyd/",
         "icon": "instagram",
-        "url": "https://instagram.com/Jheimyd",
-        "deepLink": "instagram://user?username=Jheimyd",
-        "androidPackage": "com.instagram.android",
-        "thumb": "",
-        "pinned": true
+        "description": "Hub principal · Instagram",
+        "featured": true
       },
       {
-        "id": "sp-music",
-        "platform": "Spotify",
-        "handle": "@JheimydMusic",
-        "icon": "spotify",
-        "url": "https://open.spotify.com/search/Jheimyd",
-        "deepLink": "spotify:search:Jheimyd",
-        "androidPackage": "com.spotify.music",
-        "thumb": "",
-        "pinned": false
-      },
-      {
-        "id": "sc-music",
-        "platform": "SoundCloud",
-        "handle": "@JheimydMusic",
-        "icon": "soundcloud",
-        "url": "https://soundcloud.com/jheimyd",
-        "deepLink": "soundcloud://users:jheimyd",
-        "androidPackage": "com.soundcloud.android",
-        "thumb": "",
-        "pinned": false
-      },
-      {
-        "id": "yt-music",
+        "id": "yt-jheimyd",
         "platform": "YouTube",
-        "handle": "@JheimydMusic",
+        "handle": "@Jheimyd",
+        "url": "https://www.youtube.com/@Jheimyd",
         "icon": "youtube",
-        "url": "https://youtube.com/@Jheimyd",
-        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
-        "androidPackage": "com.google.android.youtube",
-        "thumb": "",
-        "pinned": false
+        "description": "Hub principal · YouTube",
+        "featured": false
       },
       {
-        "id": "tt-music",
+        "id": "spotify-jheimyd",
+        "platform": "Spotify",
+        "handle": "@Jheimyd",
+        "url": "https://open.spotify.com/search/Jheimyd",
+        "icon": "spotify",
+        "description": "Hub principal · Spotify",
+        "featured": false
+      },
+      {
+        "id": "soundcloud-jheimyd",
+        "platform": "SoundCloud",
+        "handle": "@Jheimyd",
+        "url": "https://soundcloud.com/jheimyd",
+        "icon": "soundcloud",
+        "description": "Hub principal · SoundCloud",
+        "featured": false
+      },
+      {
+        "id": "tiktok-jheimyd",
         "platform": "TikTok",
         "handle": "@Jheimyd",
+        "url": "https://www.tiktok.com/@jheimyd",
         "icon": "tiktok",
-        "url": "https://www.tiktok.com/@Jheimyd",
-        "deepLink": "snssdk1233://user/profile/@Jheimyd",
-        "androidPackage": "com.zhiliaoapp.musically",
-        "thumb": "",
-        "pinned": false
+        "description": "Hub principal · TikTok",
+        "featured": false
+      },
+      {
+        "id": "ig-perreoanden",
+        "platform": "Instagram",
+        "handle": "@perreoanden",
+        "url": "https://www.instagram.com/perreoanden/",
+        "icon": "instagram",
+        "description": "Música · Instagram",
+        "featured": false
+      },
+      {
+        "id": "ig-rebote2am",
+        "platform": "Instagram",
+        "handle": "@rebote2am",
+        "url": "https://www.instagram.com/rebote2am/",
+        "icon": "instagram",
+        "description": "Música · Instagram",
+        "featured": false
+      },
+      {
+        "id": "gmail-perreoanden",
+        "platform": "Gmail",
+        "handle": "@perreoanden",
+        "url": "mailto:jheimyd2@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · música",
+        "featured": false
+      },
+      {
+        "id": "gmail-jheimyd",
+        "platform": "Gmail",
+        "handle": "@Jheimyd",
+        "url": "mailto:jheimydcolombia@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · hub principal",
+        "featured": false
       }
     ]
   },
@@ -153,59 +295,148 @@
     ],
     "links": [
       {
-        "id": "ig-lab",
+        "id": "ig-jheimyd",
         "platform": "Instagram",
         "handle": "@Jheimyd",
+        "url": "https://www.instagram.com/Jheimyd/",
         "icon": "instagram",
-        "url": "https://instagram.com/Jheimyd",
-        "deepLink": "instagram://user?username=Jheimyd",
-        "androidPackage": "com.instagram.android",
-        "thumb": "",
-        "pinned": true
+        "description": "Hub principal · Instagram",
+        "featured": true
       },
       {
-        "id": "yt-lab",
+        "id": "yt-jheimyd",
         "platform": "YouTube",
-        "handle": "@JheimydLab",
+        "handle": "@Jheimyd",
+        "url": "https://www.youtube.com/@Jheimyd",
         "icon": "youtube",
-        "url": "https://youtube.com/@Jheimyd",
-        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
-        "androidPackage": "com.google.android.youtube",
-        "thumb": "",
-        "pinned": false
+        "description": "Hub principal · YouTube",
+        "featured": false
       },
       {
-        "id": "tt-lab",
-        "platform": "TikTok",
-        "handle": "@JheimydLab",
-        "icon": "tiktok",
-        "url": "https://www.tiktok.com/@Jheimyd",
-        "deepLink": "snssdk1233://user/profile/@Jheimyd",
-        "androidPackage": "com.zhiliaoapp.musically",
-        "thumb": "",
-        "pinned": false
-      },
-      {
-        "id": "sp-lab",
+        "id": "spotify-jheimyd",
         "platform": "Spotify",
         "handle": "@Jheimyd",
-        "icon": "spotify",
         "url": "https://open.spotify.com/search/Jheimyd",
-        "deepLink": "spotify:search:Jheimyd",
-        "androidPackage": "com.spotify.music",
-        "thumb": "",
-        "pinned": false
+        "icon": "spotify",
+        "description": "Hub principal · Spotify",
+        "featured": false
       },
       {
-        "id": "sc-lab",
+        "id": "soundcloud-jheimyd",
         "platform": "SoundCloud",
         "handle": "@Jheimyd",
-        "icon": "soundcloud",
         "url": "https://soundcloud.com/jheimyd",
-        "deepLink": "soundcloud://users:jheimyd",
-        "androidPackage": "com.soundcloud.android",
-        "thumb": "",
-        "pinned": false
+        "icon": "soundcloud",
+        "description": "Hub principal · SoundCloud",
+        "featured": false
+      },
+      {
+        "id": "tiktok-jheimyd",
+        "platform": "TikTok",
+        "handle": "@Jheimyd",
+        "url": "https://www.tiktok.com/@jheimyd",
+        "icon": "tiktok",
+        "description": "Hub principal · TikTok",
+        "featured": false
+      },
+      {
+        "id": "ig-foodhubrd",
+        "platform": "Instagram",
+        "handle": "@foodhubrd",
+        "url": "https://www.instagram.com/foodhubrd/",
+        "icon": "instagram",
+        "description": "Proyectos · FoodHub RD",
+        "featured": false
+      },
+      {
+        "id": "ig-claymotion1",
+        "platform": "Instagram",
+        "handle": "@claymotion1",
+        "url": "https://www.instagram.com/claymotion1/",
+        "icon": "instagram",
+        "description": "Proyectos · Capilar Pro",
+        "featured": false
+      },
+      {
+        "id": "ig-cosasdeconcienciauniversal",
+        "platform": "Instagram",
+        "handle": "@cosasdeconcienciauniversal",
+        "url": "https://www.instagram.com/cosasdeconcienciauniversal/",
+        "icon": "instagram",
+        "description": "Proyectos · conCiencia",
+        "featured": false
+      },
+      {
+        "id": "yt-elsenderointerior-i8b",
+        "platform": "YouTube",
+        "handle": "@ElSenderoInterior-i8b",
+        "url": "https://www.youtube.com/@ElSenderoInterior-i8b",
+        "icon": "youtube",
+        "description": "Proyectos · Sendero",
+        "featured": false
+      },
+      {
+        "id": "yt-menteenpracticayt",
+        "platform": "YouTube",
+        "handle": "@MenteEnPracticaYT",
+        "url": "https://www.youtube.com/@MenteEnPracticaYT",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-jacobogrimberyt",
+        "platform": "YouTube",
+        "handle": "@JacoboGrimberYT",
+        "url": "https://www.youtube.com/@JacoboGrimberYT",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-saborcallejeroglobal",
+        "platform": "YouTube",
+        "handle": "@SaborCallejeroGlobal",
+        "url": "https://www.youtube.com/@SaborCallejeroGlobal",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "yt-dinerorealglobal",
+        "platform": "YouTube",
+        "handle": "@DineroRealGlobal",
+        "url": "https://www.youtube.com/@DineroRealGlobal",
+        "icon": "youtube",
+        "description": "YouTube · marca global",
+        "featured": false
+      },
+      {
+        "id": "tiktok-bestvids431",
+        "platform": "TikTok",
+        "handle": "@bestvids431",
+        "url": "https://www.tiktok.com/@bestvids431",
+        "icon": "tiktok",
+        "description": "TikTok · marca global",
+        "featured": false
+      },
+      {
+        "id": "gmail-foodhubrd",
+        "platform": "Gmail",
+        "handle": "@foodhubrd",
+        "url": "mailto:jheimydfoodhub@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · proyectos",
+        "featured": false
+      },
+      {
+        "id": "gmail-jheimyd",
+        "platform": "Gmail",
+        "handle": "@Jheimyd",
+        "url": "mailto:jheimydcolombia@gmail.com",
+        "icon": "custom",
+        "description": "Gmail · hub principal",
+        "featured": false
       }
     ]
   }

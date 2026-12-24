@@ -12,59 +12,85 @@
   ],
   "links": [
     {
-      "id": "ig-music",
+      "id": "ig-jheimyd",
       "platform": "Instagram",
       "handle": "@Jheimyd",
+      "url": "https://www.instagram.com/Jheimyd/",
       "icon": "instagram",
-      "url": "https://instagram.com/Jheimyd",
-      "deepLink": "instagram://user?username=Jheimyd",
-      "androidPackage": "com.instagram.android",
-      "thumb": "",
-      "pinned": true
+      "description": "Hub principal · Instagram",
+      "featured": true
     },
     {
-      "id": "sp-music",
-      "platform": "Spotify",
-      "handle": "@JheimydMusic",
-      "icon": "spotify",
-      "url": "https://open.spotify.com/search/Jheimyd",
-      "deepLink": "spotify:search:Jheimyd",
-      "androidPackage": "com.spotify.music",
-      "thumb": "",
-      "pinned": false
-    },
-    {
-      "id": "sc-music",
-      "platform": "SoundCloud",
-      "handle": "@JheimydMusic",
-      "icon": "soundcloud",
-      "url": "https://soundcloud.com/jheimyd",
-      "deepLink": "soundcloud://users:jheimyd",
-      "androidPackage": "com.soundcloud.android",
-      "thumb": "",
-      "pinned": false
-    },
-    {
-      "id": "yt-music",
+      "id": "yt-jheimyd",
       "platform": "YouTube",
-      "handle": "@JheimydMusic",
+      "handle": "@Jheimyd",
+      "url": "https://www.youtube.com/@Jheimyd",
       "icon": "youtube",
-      "url": "https://youtube.com/@Jheimyd",
-      "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
-      "androidPackage": "com.google.android.youtube",
-      "thumb": "",
-      "pinned": false
+      "description": "Hub principal · YouTube",
+      "featured": false
     },
     {
-      "id": "tt-music",
+      "id": "spotify-jheimyd",
+      "platform": "Spotify",
+      "handle": "@Jheimyd",
+      "url": "https://open.spotify.com/search/Jheimyd",
+      "icon": "spotify",
+      "description": "Hub principal · Spotify",
+      "featured": false
+    },
+    {
+      "id": "soundcloud-jheimyd",
+      "platform": "SoundCloud",
+      "handle": "@Jheimyd",
+      "url": "https://soundcloud.com/jheimyd",
+      "icon": "soundcloud",
+      "description": "Hub principal · SoundCloud",
+      "featured": false
+    },
+    {
+      "id": "tiktok-jheimyd",
       "platform": "TikTok",
       "handle": "@Jheimyd",
+      "url": "https://www.tiktok.com/@jheimyd",
       "icon": "tiktok",
-      "url": "https://www.tiktok.com/@Jheimyd",
-      "deepLink": "snssdk1233://user/profile/@Jheimyd",
-      "androidPackage": "com.zhiliaoapp.musically",
-      "thumb": "",
-      "pinned": false
+      "description": "Hub principal · TikTok",
+      "featured": false
+    },
+    {
+      "id": "ig-perreoanden",
+      "platform": "Instagram",
+      "handle": "@perreoanden",
+      "url": "https://www.instagram.com/perreoanden/",
+      "icon": "instagram",
+      "description": "Música · Instagram",
+      "featured": false
+    },
+    {
+      "id": "ig-rebote2am",
+      "platform": "Instagram",
+      "handle": "@rebote2am",
+      "url": "https://www.instagram.com/rebote2am/",
+      "icon": "instagram",
+      "description": "Música · Instagram",
+      "featured": false
+    },
+    {
+      "id": "gmail-perreoanden",
+      "platform": "Gmail",
+      "handle": "@perreoanden",
+      "url": "mailto:jheimyd2@gmail.com",
+      "icon": "custom",
+      "description": "Gmail · música",
+      "featured": false
+    },
+    {
+      "id": "gmail-jheimyd",
+      "platform": "Gmail",
+      "handle": "@Jheimyd",
+      "url": "mailto:jheimydcolombia@gmail.com",
+      "icon": "custom",
+      "description": "Gmail · hub principal",
+      "featured": false
     }
   ]
 }
