@@ -1,0 +1,36 @@
+{
+  "id": "foodhubrd",
+  "label": "@foodhubrd",
+  "name": "FoodHub RD",
+  "handle": "@foodhubrd",
+  "bio": "Proyectos · @foodhubrd.",
+  "avatar": "assets/gifs/avatar-foodhubrd.gif",
+  "links": [
+    {
+      "id": "ig-foodhubrd",
+      "platform": "Instagram",
+      "handle": "@foodhubrd",
+      "url": "https://www.instagram.com/foodhubrd/",
+      "icon": "instagram",
+      "description": "Proyectos · FoodHub RD",
+      "featured": false,
+      "thumb": "assets/gifs/ig-foodhubrd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "gmail-foodhubrd",
+      "platform": "Gmail",
+      "handle": "@foodhubrd",
+      "url": "mailto:jheimydfoodhub@gmail.com",
+      "icon": "custom",
+      "description": "Gmail · proyectos",
+      "featured": false,
+      "thumb": "assets/gifs/gmail-foodhubrd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

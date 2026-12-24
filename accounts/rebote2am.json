@@ -1,0 +1,36 @@
+{
+  "id": "rebote2am",
+  "label": "@rebote2am",
+  "name": "Rebote 2AM",
+  "handle": "@rebote2am",
+  "bio": "Música · @rebote2am.",
+  "avatar": "assets/gifs/avatar-rebote2am.gif",
+  "links": [
+    {
+      "id": "ig-rebote2am",
+      "platform": "Instagram",
+      "handle": "@rebote2am",
+      "url": "https://www.instagram.com/rebote2am/",
+      "icon": "instagram",
+      "description": "Música · Instagram",
+      "featured": false,
+      "thumb": "assets/gifs/ig-rebote2am.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "gmail-rebote2am",
+      "platform": "Gmail",
+      "handle": "@rebote2am",
+      "url": "mailto:jheimydcolombia@gmail.com",
+      "icon": "custom",
+      "description": "Gmail · @rebote2am",
+      "featured": false,
+      "thumb": "assets/gifs/gmail-rebote2am.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

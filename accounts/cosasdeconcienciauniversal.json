@@ -1,0 +1,23 @@
+{
+  "id": "cosasdeconcienciauniversal",
+  "label": "@cosasdeconcienciauniversal",
+  "name": "conCiencia",
+  "handle": "@cosasdeconcienciauniversal",
+  "bio": "Proyectos · conCiencia.",
+  "avatar": "assets/gifs/avatar-cosasdeconcienciauniversal.gif",
+  "links": [
+    {
+      "id": "ig-cosasdeconcienciauniversal",
+      "platform": "Instagram",
+      "handle": "@cosasdeconcienciauniversal",
+      "url": "https://www.instagram.com/cosasdeconcienciauniversal/",
+      "icon": "instagram",
+      "description": "Proyectos · conCiencia",
+      "featured": false,
+      "thumb": "assets/gifs/ig-cosasdeconcienciauniversal.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

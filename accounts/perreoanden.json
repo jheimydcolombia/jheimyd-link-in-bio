@@ -1,0 +1,36 @@
+{
+  "id": "perreoanden",
+  "label": "@perreoanden",
+  "name": "Perreo Andén",
+  "handle": "@perreoanden",
+  "bio": "Música · @perreoanden.",
+  "avatar": "assets/gifs/avatar-perreoanden.gif",
+  "links": [
+    {
+      "id": "ig-perreoanden",
+      "platform": "Instagram",
+      "handle": "@perreoanden",
+      "url": "https://www.instagram.com/perreoanden/",
+      "icon": "instagram",
+      "description": "Música · Instagram",
+      "featured": false,
+      "thumb": "assets/gifs/ig-perreoanden.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "gmail-perreoanden",
+      "platform": "Gmail",
+      "handle": "@perreoanden",
+      "url": "mailto:jheimyd2@gmail.com",
+      "icon": "custom",
+      "description": "Gmail · música",
+      "featured": false,
+      "thumb": "assets/gifs/gmail-perreoanden.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

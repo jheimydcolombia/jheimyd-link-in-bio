@@ -1,0 +1,75 @@
+{
+  "id": "globales",
+  "label": "Globales",
+  "name": "Marcas Globales",
+  "handle": "@Jheimyd",
+  "bio": "YouTube y TikTok · marcas globales.",
+  "avatar": "assets/gifs/avatar-globales.gif",
+  "links": [
+    {
+      "id": "yt-menteenpracticayt",
+      "platform": "YouTube",
+      "handle": "@MenteEnPracticaYT",
+      "url": "https://www.youtube.com/@MenteEnPracticaYT",
+      "icon": "youtube",
+      "description": "YouTube · marca global",
+      "featured": false,
+      "thumb": "assets/gifs/yt-menteenpracticayt.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "yt-jacobogrimberyt",
+      "platform": "YouTube",
+      "handle": "@JacoboGrimberYT",
+      "url": "https://www.youtube.com/@JacoboGrimberYT",
+      "icon": "youtube",
+      "description": "YouTube · marca global",
+      "featured": false,
+      "thumb": "assets/gifs/yt-jacobogrimberyt.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "yt-saborcallejeroglobal",
+      "platform": "YouTube",
+      "handle": "@SaborCallejeroGlobal",
+      "url": "https://www.youtube.com/@SaborCallejeroGlobal",
+      "icon": "youtube",
+      "description": "YouTube · marca global",
+      "featured": false,
+      "thumb": "assets/gifs/yt-saborcallejeroglobal.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "yt-dinerorealglobal",
+      "platform": "YouTube",
+      "handle": "@DineroRealGlobal",
+      "url": "https://www.youtube.com/@DineroRealGlobal",
+      "icon": "youtube",
+      "description": "YouTube · marca global",
+      "featured": false,
+      "thumb": "assets/gifs/yt-dinerorealglobal.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    },
+    {
+      "id": "tiktok-bestvids431",
+      "platform": "TikTok",
+      "handle": "@bestvids431",
+      "url": "https://www.tiktok.com/@bestvids431",
+      "icon": "tiktok",
+      "description": "TikTok · marca global",
+      "featured": false,
+      "thumb": "assets/gifs/tiktok-bestvids431.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

@@ -1,18 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=musica</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=proyectos</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=jheimyd</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=perreoanden</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=rebote2am</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=foodhubrd</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=claymotion1</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=cosasdeconcienciauniversal</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=sendero</loc></url>
+  <url><loc>https://jheimydcolombia.github.io/jheimyd-link-in-bio/?p=globales</loc></url>
 </urlset>

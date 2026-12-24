@@ -1,15 +1,10 @@
 {
-  "id": "musica",
-  "label": "Música",
-  "name": "Jheimyd Music",
+  "id": "jheimyd",
+  "label": "@Jheimyd",
+  "name": "Jheimyd",
   "handle": "@Jheimyd",
-  "bio": "Lanzamientos, sesiones y beats originales.",
-  "avatar": "assets/gifs/avatar-musica.gif",
-  "orbs": [
-    "radial-gradient(circle, #1db954 0%, #0d5c2b 58%, transparent 78%)",
-    "radial-gradient(circle, #ff7e5f 0%, #b83227 56%, transparent 78%)",
-    "radial-gradient(circle, #6a11cb 0%, #2575fc 58%, transparent 78%)"
-  ],
+  "bio": "Hub principal · todas mis redes @Jheimyd.",
+  "avatar": "assets/gifs/avatar-jheimyd.gif",
   "links": [
     {
       "id": "ig-jheimyd",
@@ -72,45 +67,6 @@
       "description": "Hub principal · TikTok",
       "featured": false,
       "thumb": "assets/gifs/tiktok-jheimyd.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
-    },
-    {
-      "id": "ig-perreoanden",
-      "platform": "Instagram",
-      "handle": "@perreoanden",
-      "url": "https://www.instagram.com/perreoanden/",
-      "icon": "instagram",
-      "description": "Música · Instagram",
-      "featured": false,
-      "thumb": "assets/gifs/ig-perreoanden.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
-    },
-    {
-      "id": "ig-rebote2am",
-      "platform": "Instagram",
-      "handle": "@rebote2am",
-      "url": "https://www.instagram.com/rebote2am/",
-      "icon": "instagram",
-      "description": "Música · Instagram",
-      "featured": false,
-      "thumb": "assets/gifs/ig-rebote2am.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
-    },
-    {
-      "id": "gmail-perreoanden",
-      "platform": "Gmail",
-      "handle": "@perreoanden",
-      "url": "mailto:jheimyd2@gmail.com",
-      "icon": "custom",
-      "description": "Gmail · música",
-      "featured": false,
-      "thumb": "assets/gifs/gmail-perreoanden.gif",
       "pinned": false,
       "deepLink": "",
       "androidPackage": ""

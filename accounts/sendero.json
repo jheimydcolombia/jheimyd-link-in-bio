@@ -1,0 +1,23 @@
+{
+  "id": "sendero",
+  "label": "@ElSenderoInterior-i8b",
+  "name": "Sendero",
+  "handle": "@ElSenderoInterior-i8b",
+  "bio": "Proyectos · Sendero.",
+  "avatar": "assets/gifs/avatar-sendero.gif",
+  "links": [
+    {
+      "id": "yt-elsenderointerior-i8b",
+      "platform": "YouTube",
+      "handle": "@ElSenderoInterior-i8b",
+      "url": "https://www.youtube.com/@ElSenderoInterior-i8b",
+      "icon": "youtube",
+      "description": "Proyectos · Sendero",
+      "featured": false,
+      "thumb": "assets/gifs/yt-elsenderointerior-i8b.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "claymotion1",
+  "label": "@claymotion1",
+  "name": "Capilar Pro",
+  "handle": "@claymotion1",
+  "bio": "Proyectos · Capilar Pro.",
+  "avatar": "assets/gifs/avatar-claymotion1.gif",
+  "links": [
+    {
+      "id": "ig-claymotion1",
+      "platform": "Instagram",
+      "handle": "@claymotion1",
+      "url": "https://www.instagram.com/claymotion1/",
+      "icon": "instagram",
+      "description": "Proyectos · Capilar Pro",
+      "featured": false,
+      "thumb": "assets/gifs/ig-claymotion1.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
+    }
+  ]
+}
