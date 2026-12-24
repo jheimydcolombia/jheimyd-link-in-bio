@@ -4,7 +4,7 @@
   "name": "Jheimyd Music",
   "handle": "@Jheimyd",
   "bio": "Lanzamientos, sesiones y beats originales.",
-  "avatar": "",
+  "avatar": "assets/gifs/avatar-musica.gif",
   "orbs": [
     "radial-gradient(circle, #1db954 0%, #0d5c2b 58%, transparent 78%)",
     "radial-gradient(circle, #ff7e5f 0%, #b83227 56%, transparent 78%)",
@@ -18,7 +18,11 @@
       "url": "https://www.instagram.com/Jheimyd/",
       "icon": "instagram",
       "description": "Hub principal · Instagram",
-      "featured": true
+      "featured": true,
+      "thumb": "assets/gifs/ig-jheimyd.gif",
+      "pinned": true,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "yt-jheimyd",
@@ -27,7 +31,11 @@
       "url": "https://www.youtube.com/@Jheimyd",
       "icon": "youtube",
       "description": "Hub principal · YouTube",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/yt-jheimyd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "spotify-jheimyd",
@@ -36,7 +44,11 @@
       "url": "https://open.spotify.com/search/Jheimyd",
       "icon": "spotify",
       "description": "Hub principal · Spotify",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/spotify-jheimyd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "soundcloud-jheimyd",
@@ -45,7 +57,11 @@
       "url": "https://soundcloud.com/jheimyd",
       "icon": "soundcloud",
       "description": "Hub principal · SoundCloud",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/soundcloud-jheimyd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "tiktok-jheimyd",
@@ -54,7 +70,11 @@
       "url": "https://www.tiktok.com/@jheimyd",
       "icon": "tiktok",
       "description": "Hub principal · TikTok",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/tiktok-jheimyd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "ig-perreoanden",
@@ -63,7 +83,11 @@
       "url": "https://www.instagram.com/perreoanden/",
       "icon": "instagram",
       "description": "Música · Instagram",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/ig-perreoanden.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "ig-rebote2am",
@@ -72,7 +96,11 @@
       "url": "https://www.instagram.com/rebote2am/",
       "icon": "instagram",
       "description": "Música · Instagram",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/ig-rebote2am.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "gmail-perreoanden",
@@ -81,7 +109,11 @@
       "url": "mailto:jheimyd2@gmail.com",
       "icon": "custom",
       "description": "Gmail · música",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/gmail-perreoanden.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     },
     {
       "id": "gmail-jheimyd",
@@ -90,7 +122,11 @@
       "url": "mailto:jheimydcolombia@gmail.com",
       "icon": "custom",
       "description": "Gmail · hub principal",
-      "featured": false
+      "featured": false,
+      "thumb": "assets/gifs/gmail-jheimyd.gif",
+      "pinned": false,
+      "deepLink": "",
+      "androidPackage": ""
     }
   ]
 }
