@@ -1471,7 +1471,7 @@
     function resolveInitialProfileId() {
       try {
         const params = new URLSearchParams(window.location.search);
-        const queryProfile = (params.get("p") || "").trim().toLowerCase();
+        const queryProfile = (({principal:'jheimyd',musica:'perreoanden',proyectos:'foodhubrd'}[params.get("p")]||params.get("p")) || "").trim().toLowerCase();
         if (queryProfile && PROFILES[queryProfile]) return queryProfile;
 
         const hash = window.location.hash.replace(/^#\/?/, "").trim().toLowerCase();
