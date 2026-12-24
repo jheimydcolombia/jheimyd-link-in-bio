@@ -1,0 +1,15 @@
+[
+  {
+    "_nota": "Plantilla informativa: solo aplica si algún día publicas tu propia app nativa Android asociada a tu dominio.",
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jheimyd.hub",
+      "sha256_cert_fingerprints": [
+        "REEMPLAZAR_CON_SHA256_DEL_CERTIFICADO_DE_TU_APP"
+      ]
+    }
+  }
+]

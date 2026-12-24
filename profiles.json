@@ -1,0 +1,212 @@
+{
+  "principal": {
+    "id": "principal",
+    "label": "Principal",
+    "name": "Jheimyd",
+    "handle": "@Jheimyd",
+    "bio": "Música, visuales y proyectos digitales.",
+    "avatar": "",
+    "orbs": [
+      "radial-gradient(circle, #ff3cac 0%, #784ba0 55%, transparent 75%)",
+      "radial-gradient(circle, #2b86c5 0%, #1db954 55%, transparent 75%)",
+      "radial-gradient(circle, #ff7e5f 0%, #6a11cb 60%, transparent 78%)"
+    ],
+    "links": [
+      {
+        "id": "ig-main",
+        "platform": "Instagram",
+        "handle": "@Jheimyd",
+        "icon": "instagram",
+        "url": "https://instagram.com/Jheimyd",
+        "deepLink": "instagram://user?username=Jheimyd",
+        "androidPackage": "com.instagram.android",
+        "thumb": "",
+        "pinned": true
+      },
+      {
+        "id": "yt-main",
+        "platform": "YouTube",
+        "handle": "@Jheimyd",
+        "icon": "youtube",
+        "url": "https://youtube.com/@Jheimyd",
+        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
+        "androidPackage": "com.google.android.youtube",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "sp-main",
+        "platform": "Spotify",
+        "handle": "@Jheimyd",
+        "icon": "spotify",
+        "url": "https://open.spotify.com/search/Jheimyd",
+        "deepLink": "spotify:search:Jheimyd",
+        "androidPackage": "com.spotify.music",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "sc-main",
+        "platform": "SoundCloud",
+        "handle": "@Jheimyd",
+        "icon": "soundcloud",
+        "url": "https://soundcloud.com/jheimyd",
+        "deepLink": "soundcloud://users:jheimyd",
+        "androidPackage": "com.soundcloud.android",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "tt-main",
+        "platform": "TikTok",
+        "handle": "@Jheimyd",
+        "icon": "tiktok",
+        "url": "https://www.tiktok.com/@Jheimyd",
+        "deepLink": "snssdk1233://user/profile/@Jheimyd",
+        "androidPackage": "com.zhiliaoapp.musically",
+        "thumb": "",
+        "pinned": false
+      }
+    ]
+  },
+  "musica": {
+    "id": "musica",
+    "label": "Música",
+    "name": "Jheimyd Music",
+    "handle": "@Jheimyd",
+    "bio": "Lanzamientos, sesiones y beats originales.",
+    "avatar": "",
+    "orbs": [
+      "radial-gradient(circle, #1db954 0%, #0d5c2b 58%, transparent 78%)",
+      "radial-gradient(circle, #ff7e5f 0%, #b83227 56%, transparent 78%)",
+      "radial-gradient(circle, #6a11cb 0%, #2575fc 58%, transparent 78%)"
+    ],
+    "links": [
+      {
+        "id": "ig-music",
+        "platform": "Instagram",
+        "handle": "@Jheimyd",
+        "icon": "instagram",
+        "url": "https://instagram.com/Jheimyd",
+        "deepLink": "instagram://user?username=Jheimyd",
+        "androidPackage": "com.instagram.android",
+        "thumb": "",
+        "pinned": true
+      },
+      {
+        "id": "sp-music",
+        "platform": "Spotify",
+        "handle": "@JheimydMusic",
+        "icon": "spotify",
+        "url": "https://open.spotify.com/search/Jheimyd",
+        "deepLink": "spotify:search:Jheimyd",
+        "androidPackage": "com.spotify.music",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "sc-music",
+        "platform": "SoundCloud",
+        "handle": "@JheimydMusic",
+        "icon": "soundcloud",
+        "url": "https://soundcloud.com/jheimyd",
+        "deepLink": "soundcloud://users:jheimyd",
+        "androidPackage": "com.soundcloud.android",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "yt-music",
+        "platform": "YouTube",
+        "handle": "@JheimydMusic",
+        "icon": "youtube",
+        "url": "https://youtube.com/@Jheimyd",
+        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
+        "androidPackage": "com.google.android.youtube",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "tt-music",
+        "platform": "TikTok",
+        "handle": "@Jheimyd",
+        "icon": "tiktok",
+        "url": "https://www.tiktok.com/@Jheimyd",
+        "deepLink": "snssdk1233://user/profile/@Jheimyd",
+        "androidPackage": "com.zhiliaoapp.musically",
+        "thumb": "",
+        "pinned": false
+      }
+    ]
+  },
+  "proyectos": {
+    "id": "proyectos",
+    "label": "Proyectos",
+    "name": "Jheimyd Lab",
+    "handle": "@Jheimyd",
+    "bio": "Experimentos visuales, sonido y herramientas creativas.",
+    "avatar": "",
+    "orbs": [
+      "radial-gradient(circle, #25f4ee 0%, #1a4b8c 58%, transparent 78%)",
+      "radial-gradient(circle, #fe2c55 0%, #5c164e 58%, transparent 78%)",
+      "radial-gradient(circle, #7f5af0 0%, #16161a 65%, transparent 80%)"
+    ],
+    "links": [
+      {
+        "id": "ig-lab",
+        "platform": "Instagram",
+        "handle": "@Jheimyd",
+        "icon": "instagram",
+        "url": "https://instagram.com/Jheimyd",
+        "deepLink": "instagram://user?username=Jheimyd",
+        "androidPackage": "com.instagram.android",
+        "thumb": "",
+        "pinned": true
+      },
+      {
+        "id": "yt-lab",
+        "platform": "YouTube",
+        "handle": "@JheimydLab",
+        "icon": "youtube",
+        "url": "https://youtube.com/@Jheimyd",
+        "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
+        "androidPackage": "com.google.android.youtube",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "tt-lab",
+        "platform": "TikTok",
+        "handle": "@JheimydLab",
+        "icon": "tiktok",
+        "url": "https://www.tiktok.com/@Jheimyd",
+        "deepLink": "snssdk1233://user/profile/@Jheimyd",
+        "androidPackage": "com.zhiliaoapp.musically",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "sp-lab",
+        "platform": "Spotify",
+        "handle": "@Jheimyd",
+        "icon": "spotify",
+        "url": "https://open.spotify.com/search/Jheimyd",
+        "deepLink": "spotify:search:Jheimyd",
+        "androidPackage": "com.spotify.music",
+        "thumb": "",
+        "pinned": false
+      },
+      {
+        "id": "sc-lab",
+        "platform": "SoundCloud",
+        "handle": "@Jheimyd",
+        "icon": "soundcloud",
+        "url": "https://soundcloud.com/jheimyd",
+        "deepLink": "soundcloud://users:jheimyd",
+        "androidPackage": "com.soundcloud.android",
+        "thumb": "",
+        "pinned": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_nota": "Plantilla informativa: solo aplica si algún día publicas tu propia app nativa iOS asociada a tu dominio.",
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "REEMPLAZAR_TEAM_ID.com.jheimyd.hub",
+        "paths": [
+          "/*"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "proyectos",
+  "label": "Proyectos",
+  "name": "Jheimyd Lab",
+  "handle": "@Jheimyd",
+  "bio": "Experimentos visuales, sonido y herramientas creativas.",
+  "avatar": "",
+  "orbs": [
+    "radial-gradient(circle, #25f4ee 0%, #1a4b8c 58%, transparent 78%)",
+    "radial-gradient(circle, #fe2c55 0%, #5c164e 58%, transparent 78%)",
+    "radial-gradient(circle, #7f5af0 0%, #16161a 65%, transparent 80%)"
+  ],
+  "links": [
+    {
+      "id": "ig-lab",
+      "platform": "Instagram",
+      "handle": "@Jheimyd",
+      "icon": "instagram",
+      "url": "https://instagram.com/Jheimyd",
+      "deepLink": "instagram://user?username=Jheimyd",
+      "androidPackage": "com.instagram.android",
+      "thumb": "",
+      "pinned": true
+    },
+    {
+      "id": "yt-lab",
+      "platform": "YouTube",
+      "handle": "@JheimydLab",
+      "icon": "youtube",
+      "url": "https://youtube.com/@Jheimyd",
+      "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
+      "androidPackage": "com.google.android.youtube",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "tt-lab",
+      "platform": "TikTok",
+      "handle": "@JheimydLab",
+      "icon": "tiktok",
+      "url": "https://www.tiktok.com/@Jheimyd",
+      "deepLink": "snssdk1233://user/profile/@Jheimyd",
+      "androidPackage": "com.zhiliaoapp.musically",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "sp-lab",
+      "platform": "Spotify",
+      "handle": "@Jheimyd",
+      "icon": "spotify",
+      "url": "https://open.spotify.com/search/Jheimyd",
+      "deepLink": "spotify:search:Jheimyd",
+      "androidPackage": "com.spotify.music",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "sc-lab",
+      "platform": "SoundCloud",
+      "handle": "@Jheimyd",
+      "icon": "soundcloud",
+      "url": "https://soundcloud.com/jheimyd",
+      "deepLink": "soundcloud://users:jheimyd",
+      "androidPackage": "com.soundcloud.android",
+      "thumb": "",
+      "pinned": false
+    }
+  ]
+}

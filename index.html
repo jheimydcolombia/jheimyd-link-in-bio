@@ -1,0 +1,2048 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>Jheimyd</title>
+  <meta name="description" content="Música, visuales y proyectos digitales." />
+  <meta property="og:title" content="Jheimyd" />
+  <meta property="og:description" content="Música, visuales y proyectos digitales." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jheimyd" />
+  <meta name="twitter:description" content="Música, visuales y proyectos digitales." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6ec4' stop-opacity='0.85'/%3E%3Cstop offset='50%25' stop-color='%23ffffff' stop-opacity='0.55'/%3E%3Cstop offset='100%25' stop-color='%235aafff' stop-opacity='0.85'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23000000'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Inter,-apple-system,BlinkMacSystemFont,sans-serif' font-size='30' font-weight='700' fill='%23ffffff'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #000000;
+      --glass-bg: rgba(255, 255, 255, 0.04);
+      --glass-bg-hover: rgba(255, 255, 255, 0.075);
+      --glass-bg-strong: rgba(14, 14, 16, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --glass-border-hover: rgba(255, 255, 255, 0.24);
+      --text-primary: #ffffff;
+      --text-secondary: rgba(255, 255, 255, 0.62);
+      --text-muted: rgba(255, 255, 255, 0.42);
+      --radius-card: 22px;
+      --radius-thumb: 14px;
+      --blur: 20px;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    body {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 28px 18px 64px;
+      min-height: 100vh;
+    }
+
+    /* --------------------------------------------------
+       Orbes de luz multicolor sutiles sobre #000000
+       opacity: 0.25 - 0.28 | blur: 85px
+    -------------------------------------------------- */
+    .ambient-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background: #000000;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      -webkit-filter: blur(85px);
+      will-change: transform;
+      transition: background 0.9s ease;
+    }
+
+    .orb-1 {
+      width: 340px;
+      height: 340px;
+      top: -90px;
+      left: 50%;
+      transform: translateX(-85%);
+      opacity: 0.27;
+      background: radial-gradient(circle, #ff3cac 0%, #784ba0 55%, transparent 75%);
+      animation: floatOrb1 18s ease-in-out infinite alternate;
+    }
+
+    .orb-2 {
+      width: 360px;
+      height: 360px;
+      top: 26%;
+      right: -120px;
+      opacity: 0.26;
+      background: radial-gradient(circle, #2b86c5 0%, #1db954 55%, transparent 75%);
+      animation: floatOrb2 22s ease-in-out infinite alternate;
+    }
+
+    .orb-3 {
+      width: 320px;
+      height: 320px;
+      bottom: -80px;
+      left: -90px;
+      opacity: 0.25;
+      background: radial-gradient(circle, #ff7e5f 0%, #6a11cb 60%, transparent 78%);
+      animation: floatOrb3 20s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatOrb1 {
+      0% { transform: translate(-85%, 0) scale(1); }
+      100% { transform: translate(-65%, 45px) scale(1.1); }
+    }
+
+    @keyframes floatOrb2 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-45px, -35px) scale(1.08); }
+    }
+
+    @keyframes floatOrb3 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(55px, -30px) scale(1.12); }
+    }
+
+    /* Superficie reutilizable Liquid Glass */
+    .liquid-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(var(--blur));
+      -webkit-backdrop-filter: blur(var(--blur));
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.08),
+        0 10px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    /* --------------------------------------------------
+       Barra superior discreta (Selector Hub + Editar)
+    -------------------------------------------------- */
+    .top-bar {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+
+    .profile-switcher {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      border-radius: 999px;
+      gap: 2px;
+      max-width: calc(100% - 92px);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .profile-switcher::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hub-pill {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .hub-pill:hover {
+      color: #ffffff;
+    }
+
+    .hub-pill.active {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .edit-toggle {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: color 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .edit-toggle:hover {
+      color: #ffffff;
+      background: var(--glass-bg-hover);
+      border-color: var(--glass-border-hover);
+    }
+
+    .edit-toggle svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    /* --------------------------------------------------
+       Contenedor principal
+    -------------------------------------------------- */
+    .hub-container {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      max-width: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Cabecera de perfil */
+    .profile-header {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .avatar-ring {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      padding: 3px;
+      border-radius: 50%;
+      margin-bottom: 18px;
+      background: conic-gradient(
+        from 140deg,
+        rgba(255, 255, 255, 0.55),
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 110, 196, 0.5),
+        rgba(90, 175, 255, 0.45),
+        rgba(255, 255, 255, 0.55)
+      );
+      box-shadow:
+        0 0 32px rgba(255, 255, 255, 0.08),
+        0 10px 30px rgba(0, 0, 0, 0.65);
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #0a0a0c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .avatar-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-monogram {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: rgba(255, 255, 255, 0.94);
+      background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.16), rgba(10, 10, 12, 0.96) 72%);
+    }
+
+    .profile-name {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .profile-handle {
+      margin-top: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: 0.005em;
+    }
+
+    .profile-bio {
+      margin-top: 12px;
+      max-width: 340px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.72);
+      font-weight: 400;
+    }
+
+    /* --------------------------------------------------
+       Lista de tarjetas de plataforma
+    -------------------------------------------------- */
+    .links-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-card {
+      position: relative;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 11px;
+      border-radius: var(--radius-card);
+      text-decoration: none;
+      color: var(--text-primary);
+      cursor: pointer;
+      transition:
+        transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+        background 0.24s ease,
+        border-color 0.24s ease,
+        box-shadow 0.24s ease;
+      overflow: hidden;
+    }
+
+    .link-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, rgba(255, 255, 255, 0.06) 0%, transparent 45%);
+      opacity: 0;
+      transition: opacity 0.28s ease;
+      pointer-events: none;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      background: var(--glass-bg-hover);
+      border-color: var(--glass-border-hover);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 14px 38px rgba(0, 0, 0, 0.55);
+    }
+
+    .link-card:hover::before {
+      opacity: 1;
+    }
+
+    .link-card:active {
+      transform: translateY(0) scale(0.988);
+    }
+
+    /* Izquierda: miniatura cuadrada redondeada */
+    .card-thumb {
+      position: relative;
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      border-radius: var(--radius-thumb);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Degradados minimalistas por marca (sin textos) */
+    .grad-instagram {
+      background: linear-gradient(135deg, #feda75 0%, #fa7e1e 28%, #d62976 62%, #4f5bd5 100%);
+    }
+    .grad-youtube {
+      background: linear-gradient(135deg, #ff3b30 0%, #9b0b18 65%, #1c0508 100%);
+    }
+    .grad-spotify {
+      background: linear-gradient(135deg, #1ed760 0%, #0f8039 58%, #07190e 100%);
+    }
+    .grad-soundcloud {
+      background: linear-gradient(135deg, #ff8800 0%, #d94300 60%, #240c02 100%);
+    }
+    .grad-tiktok {
+      background: linear-gradient(135deg, #25f4ee 0%, #121216 50%, #fe2c55 100%);
+    }
+    .grad-custom {
+      background: linear-gradient(135deg, #52525b 0%, #27272a 55%, #09090b 100%);
+    }
+
+    /* Centro: nombre + @usuario */
+    .card-meta {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .card-platform {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-handle {
+      font-size: 13.5px;
+      font-weight: 400;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Derecha: logo oficial monocromático/blanco (mismo tamaño que miniatura) */
+    .card-icon {
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.92);
+      transition: transform 0.24s ease, color 0.24s ease;
+    }
+
+    .link-card:hover .card-icon {
+      transform: scale(1.06);
+      color: #ffffff;
+    }
+
+    .card-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Footer mínimo */
+    .hub-footer {
+      margin-top: 38px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.28);
+      letter-spacing: 0.02em;
+      text-align: center;
+    }
+
+    /* --------------------------------------------------
+       Toast sutil
+    -------------------------------------------------- */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 200;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #ffffff;
+      background: rgba(20, 20, 24, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* --------------------------------------------------
+       Panel / Drawer de Edición Rápida (Liquid Glass)
+    -------------------------------------------------- */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(0, 0, 0, 0.58);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .editor-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 100;
+      width: 100%;
+      max-width: 440px;
+      background: var(--glass-bg-strong);
+      backdrop-filter: blur(28px);
+      -webkit-backdrop-filter: blur(28px);
+      border-left: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.72);
+      transform: translateX(100%);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .editor-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .drawer-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .drawer-subtitle {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .icon-btn {
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.05);
+      color: rgba(255, 255, 255, 0.85);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.24);
+    }
+
+    .drawer-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 12px 20px 0;
+      flex-shrink: 0;
+    }
+
+    .drawer-tab {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-secondary);
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .drawer-tab.active {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .section-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-secondary);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.72);
+      font-weight: 500;
+    }
+
+    .field input[type="text"],
+    .field input[type="url"],
+    .field textarea,
+    .field select {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 9px 11px;
+      color: #ffffff;
+      font-family: var(--font);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus {
+      border-color: rgba(255, 255, 255, 0.34);
+      background: rgba(0, 0, 0, 0.65);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 60px;
+    }
+
+    .avatar-upload-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .preview-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #0d0d10;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .preview-circle img,
+    .preview-square img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .preview-square {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      flex-shrink: 0;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      color: #ffffff;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.13);
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #000000;
+      border-color: #ffffff;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background: rgba(255, 255, 255, 0.88);
+    }
+
+    .btn-danger {
+      color: #ff8a80;
+      border-color: rgba(255, 90, 90, 0.28);
+      background: rgba(255, 90, 90, 0.08);
+    }
+
+    .btn-danger:hover {
+      background: rgba(255, 90, 90, 0.18);
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      font-size: 11px;
+      border-radius: 8px;
+    }
+
+    .hidden-file {
+      display: none;
+    }
+
+    .card-editor-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card-editor-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-editor-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .pin-badge {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    .drawer-footer {
+      padding: 14px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: space-between;
+      flex-shrink: 0;
+      background: rgba(10, 10, 12, 0.92);
+    }
+
+    .code-box {
+      background: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.85);
+      overflow-x: auto;
+      white-space: pre;
+    }
+
+    .note-text {
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .confirm-inline {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(255, 90, 90, 0.1);
+      border: 1px solid rgba(255, 90, 90, 0.28);
+      font-size: 12px;
+      color: #ffcdd2;
+    }
+
+    .confirm-inline.show {
+      display: flex;
+    }
+
+    .field-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    @media (max-width: 440px) {
+      body {
+        padding: 20px 14px 52px;
+      }
+      .top-bar {
+        margin-bottom: 26px;
+      }
+      .link-card {
+        padding: 10px;
+        gap: 12px;
+      }
+      .card-thumb,
+      .card-icon {
+        width: 54px;
+        height: 54px;
+      }
+      .field-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Orbes sutiles multicolor sobre lienzo negro puro #000000 -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="orb orb-1" id="orb1"></div>
+    <div class="orb orb-2" id="orb2"></div>
+    <div class="orb orb-3" id="orb3"></div>
+  </div>
+
+  <!-- Barra superior minimalista -->
+  <header class="top-bar">
+    <nav class="profile-switcher liquid-glass" id="profileSwitcher" aria-label="Perfiles"></nav>
+    <button type="button" class="edit-toggle liquid-glass" id="openEditorBtn" aria-label="Abrir edición rápida">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 20h9"></path>
+        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+      </svg>
+      <span>Editar</span>
+    </button>
+  </header>
+
+  <!-- Vista pública limpia -->
+  <main class="hub-container">
+    <section class="profile-header">
+      <div class="avatar-ring">
+        <div class="avatar-inner" id="avatarContainer"></div>
+      </div>
+      <h1 class="profile-name" id="profileName"></h1>
+      <p class="profile-handle" id="profileHandle"></p>
+      <p class="profile-bio" id="profileBio"></p>
+    </section>
+
+    <section class="links-list" id="linksList" aria-label="Enlaces"></section>
+
+    <footer class="hub-footer" id="hubFooter"></footer>
+  </main>
+
+  <!-- Panel lateral de Edición Rápida (Liquid Glass) -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="editor-drawer" id="editorDrawer" aria-hidden="true" aria-label="Panel de edición rápida">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-title">Edición rápida</div>
+        <div class="drawer-subtitle" id="drawerProfileLabel">Perfil activo</div>
+      </div>
+      <button type="button" class="icon-btn" id="closeEditorBtn" aria-label="Cerrar panel">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-tabs">
+      <button type="button" class="drawer-tab active" data-tab="profile">Perfil y enlaces</button>
+      <button type="button" class="drawer-tab" data-tab="deeplink">App Links</button>
+    </div>
+
+    <div class="drawer-body" id="tabProfile">
+      <div class="section-card">
+        <div class="section-label">Identidad del perfil</div>
+        <div class="avatar-upload-row">
+          <div class="preview-circle" id="editorAvatarPreview"></div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-sm" id="uploadAvatarBtn">Subir avatar</button>
+            <button type="button" class="btn btn-sm" id="clearAvatarBtn">Quitar</button>
+            <input type="file" id="avatarFileInput" class="hidden-file" accept="image/gif,image/png,image/jpeg,image/webp" />
+          </div>
+        </div>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="editName">Nombre visible</label>
+            <input type="text" id="editName" placeholder="Jheimyd" />
+          </div>
+          <div class="field">
+            <label for="editHandle">Usuario principal</label>
+            <input type="text" id="editHandle" placeholder="@Jheimyd" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="editBio">Bio corta</label>
+          <textarea id="editBio" placeholder="Música, visuales y proyectos digitales."></textarea>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <span class="section-label">Tarjetas de plataforma</span>
+        <button type="button" class="btn btn-sm" id="addCardBtn">+ Añadir tarjeta</button>
+      </div>
+
+      <div id="cardsEditorList" style="display:flex;flex-direction:column;gap:10px;"></div>
+    </div>
+
+    <div class="drawer-body" id="tabDeeplink" style="display:none;">
+      <div class="section-card">
+        <div class="section-label">Aclaración técnica</div>
+        <p class="note-text">
+          Los archivos <strong>apple-app-site-association</strong> (iOS) y <strong>assetlinks.json</strong> (Android)
+          solo se publican si algún día desarrollas y firmas tu <strong>propia app nativa</strong> asociada a tu dominio.
+          Para abrir apps de terceros (Instagram, YouTube, Spotify, SoundCloud, TikTok) se usa el enrutador JS con
+          esquemas URL e <code>intent://</code> con fallback automático a la web.
+        </p>
+      </div>
+
+      <div class="section-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div class="section-label">iOS: /.well-known/apple-app-site-association</div>
+          <button type="button" class="btn btn-sm" id="copyAasaBtn">Copiar</button>
+        </div>
+        <pre class="code-box" id="aasaCode"></pre>
+      </div>
+
+      <div class="section-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div class="section-label">Android: /.well-known/assetlinks.json</div>
+          <button type="button" class="btn btn-sm" id="copyAssetlinksBtn">Copiar</button>
+        </div>
+        <pre class="code-box" id="assetlinksCode"></pre>
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="confirm-inline" id="resetConfirmBox">
+        <span>¿Restaurar valores originales?</span>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn btn-sm btn-danger" id="confirmResetYes">Sí</button>
+          <button type="button" class="btn btn-sm" id="confirmResetNo">No</button>
+        </div>
+      </div>
+      <div class="btn-row" style="width:100%;justify-content:space-between;">
+        <button type="button" class="btn btn-danger" id="resetBtn">Restaurar</button>
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn" id="downloadJsonBtn">Descargar JSON</button>
+          <button type="button" class="btn btn-primary" id="exportJsonBtn">Exportar JSON</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       1. CONFIGURACIÓN CENTRALIZADA (HUB-AND-SPOKE)
+       Edita este objeto PROFILES y pégalo de vuelta con "Exportar JSON"
+       cuando quieras publicar cambios permanentes en GitHub Pages o Vercel.
+    ===================================================================== */
+    const DEFAULT_PROFILES = {
+      principal: {
+        id: "principal",
+        label: "Principal",
+        name: "Jheimyd",
+        handle: "@Jheimyd",
+        bio: "Música, visuales y proyectos digitales.",
+        avatar: "",
+        orbs: [
+          "radial-gradient(circle, #ff3cac 0%, #784ba0 55%, transparent 75%)",
+          "radial-gradient(circle, #2b86c5 0%, #1db954 55%, transparent 75%)",
+          "radial-gradient(circle, #ff7e5f 0%, #6a11cb 60%, transparent 78%)"
+        ],
+        links: [
+          {
+            id: "ig-main",
+            platform: "Instagram",
+            handle: "@Jheimyd",
+            icon: "instagram",
+            url: "https://instagram.com/Jheimyd",
+            deepLink: "instagram://user?username=Jheimyd",
+            androidPackage: "com.instagram.android",
+            thumb: "",
+            pinned: true
+          },
+          {
+            id: "yt-main",
+            platform: "YouTube",
+            handle: "@Jheimyd",
+            icon: "youtube",
+            url: "https://youtube.com/@Jheimyd",
+            deepLink: "vnd.youtube://www.youtube.com/@Jheimyd",
+            androidPackage: "com.google.android.youtube",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "sp-main",
+            platform: "Spotify",
+            handle: "@Jheimyd",
+            icon: "spotify",
+            url: "https://open.spotify.com/search/Jheimyd",
+            deepLink: "spotify:search:Jheimyd",
+            androidPackage: "com.spotify.music",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "sc-main",
+            platform: "SoundCloud",
+            handle: "@Jheimyd",
+            icon: "soundcloud",
+            url: "https://soundcloud.com/jheimyd",
+            deepLink: "soundcloud://users:jheimyd",
+            androidPackage: "com.soundcloud.android",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "tt-main",
+            platform: "TikTok",
+            handle: "@Jheimyd",
+            icon: "tiktok",
+            url: "https://www.tiktok.com/@Jheimyd",
+            deepLink: "snssdk1233://user/profile/@Jheimyd",
+            androidPackage: "com.zhiliaoapp.musically",
+            thumb: "",
+            pinned: false
+          }
+        ]
+      },
+      musica: {
+        id: "musica",
+        label: "Música",
+        name: "Jheimyd Music",
+        handle: "@Jheimyd",
+        bio: "Lanzamientos, sesiones y beats originales.",
+        avatar: "",
+        orbs: [
+          "radial-gradient(circle, #1db954 0%, #0d5c2b 58%, transparent 78%)",
+          "radial-gradient(circle, #ff7e5f 0%, #b83227 56%, transparent 78%)",
+          "radial-gradient(circle, #6a11cb 0%, #2575fc 58%, transparent 78%)"
+        ],
+        links: [
+          {
+            id: "ig-music",
+            platform: "Instagram",
+            handle: "@Jheimyd",
+            icon: "instagram",
+            url: "https://instagram.com/Jheimyd",
+            deepLink: "instagram://user?username=Jheimyd",
+            androidPackage: "com.instagram.android",
+            thumb: "",
+            pinned: true
+          },
+          {
+            id: "sp-music",
+            platform: "Spotify",
+            handle: "@JheimydMusic",
+            icon: "spotify",
+            url: "https://open.spotify.com/search/Jheimyd",
+            deepLink: "spotify:search:Jheimyd",
+            androidPackage: "com.spotify.music",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "sc-music",
+            platform: "SoundCloud",
+            handle: "@JheimydMusic",
+            icon: "soundcloud",
+            url: "https://soundcloud.com/jheimyd",
+            deepLink: "soundcloud://users:jheimyd",
+            androidPackage: "com.soundcloud.android",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "yt-music",
+            platform: "YouTube",
+            handle: "@JheimydMusic",
+            icon: "youtube",
+            url: "https://youtube.com/@Jheimyd",
+            deepLink: "vnd.youtube://www.youtube.com/@Jheimyd",
+            androidPackage: "com.google.android.youtube",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "tt-music",
+            platform: "TikTok",
+            handle: "@Jheimyd",
+            icon: "tiktok",
+            url: "https://www.tiktok.com/@Jheimyd",
+            deepLink: "snssdk1233://user/profile/@Jheimyd",
+            androidPackage: "com.zhiliaoapp.musically",
+            thumb: "",
+            pinned: false
+          }
+        ]
+      },
+      proyectos: {
+        id: "proyectos",
+        label: "Proyectos",
+        name: "Jheimyd Lab",
+        handle: "@Jheimyd",
+        bio: "Experimentos visuales, sonido y herramientas creativas.",
+        avatar: "",
+        orbs: [
+          "radial-gradient(circle, #25f4ee 0%, #1a4b8c 58%, transparent 78%)",
+          "radial-gradient(circle, #fe2c55 0%, #5c164e 58%, transparent 78%)",
+          "radial-gradient(circle, #7f5af0 0%, #16161a 65%, transparent 80%)"
+        ],
+        links: [
+          {
+            id: "ig-lab",
+            platform: "Instagram",
+            handle: "@Jheimyd",
+            icon: "instagram",
+            url: "https://instagram.com/Jheimyd",
+            deepLink: "instagram://user?username=Jheimyd",
+            androidPackage: "com.instagram.android",
+            thumb: "",
+            pinned: true
+          },
+          {
+            id: "yt-lab",
+            platform: "YouTube",
+            handle: "@JheimydLab",
+            icon: "youtube",
+            url: "https://youtube.com/@Jheimyd",
+            deepLink: "vnd.youtube://www.youtube.com/@Jheimyd",
+            androidPackage: "com.google.android.youtube",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "tt-lab",
+            platform: "TikTok",
+            handle: "@JheimydLab",
+            icon: "tiktok",
+            url: "https://www.tiktok.com/@Jheimyd",
+            deepLink: "snssdk1233://user/profile/@Jheimyd",
+            androidPackage: "com.zhiliaoapp.musically",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "sp-lab",
+            platform: "Spotify",
+            handle: "@Jheimyd",
+            icon: "spotify",
+            url: "https://open.spotify.com/search/Jheimyd",
+            deepLink: "spotify:search:Jheimyd",
+            androidPackage: "com.spotify.music",
+            thumb: "",
+            pinned: false
+          },
+          {
+            id: "sc-lab",
+            platform: "SoundCloud",
+            handle: "@Jheimyd",
+            icon: "soundcloud",
+            url: "https://soundcloud.com/jheimyd",
+            deepLink: "soundcloud://users:jheimyd",
+            androidPackage: "com.soundcloud.android",
+            thumb: "",
+            pinned: false
+          }
+        ]
+      }
+    };
+
+    /* Logos oficiales SVG limpios y monocromáticos/blancos */
+    const PLATFORM_SVGS = {
+      instagram: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>`,
+      youtube: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 1.96C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.32V8.68L15.5 12l-5.75 3.32z"/></svg>`,
+      spotify: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 0 1-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.623.623 0 0 1-.277-1.215c3.809-.87 7.076-.496 9.712 1.115a.623.623 0 0 1 .207.857zm1.223-2.722a.78.78 0 0 1-1.072.257c-2.687-1.652-6.785-2.131-9.965-1.166a.78.78 0 0 1-.453-1.492c3.632-1.102 8.147-.568 11.234 1.329a.78.78 0 0 1 .256 1.072zm.105-2.835C14.692 8.95 9.375 8.775 6.297 9.71a.935.935 0 1 1-.543-1.79c3.532-1.072 9.404-.865 13.115 1.338a.935.935 0 0 1-.955 1.609z"/></svg>`,
+      soundcloud: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.6 17.5h7.65a2.75 2.75 0 0 0 .35-5.48 4.4 4.4 0 0 0-8.46-1.12 2.4 2.4 0 0 0-.1 4.78v.02c0 1 .25 1.8.56 1.8zm-2.3-7.6c-.45 0-.82.37-.82.82v5.96c0 .45.37.82.82.82s.82-.37.82-.82v-5.96c0-.45-.37-.82-.82-.82zm-2.55 1.25c-.4 0-.72.32-.72.72v4.9c0 .4.32.72.72.72s.72-.32.72-.72v-4.9c0-.4-.32-.72-.72-.72zm-2.45 1.6c-.36 0-.65.29-.65.65v3.45c0 .36.29.65.65.65s.65-.29.65-.65V13.4c0-.36-.29-.65-.65-.65zm-2.35 1.3c-.3 0-.55.25-.55.55v1.9c0 .3.25.55.55.55s.55-.25.55-.55v-1.9c0-.3-.25-.55-.55-.55z"/></svg>`,
+      tiktok: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>`,
+      custom: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>`
+    };
+
+    const PLATFORM_GRADIENTS = {
+      instagram: "grad-instagram",
+      youtube: "grad-youtube",
+      spotify: "grad-spotify",
+      soundcloud: "grad-soundcloud",
+      tiktok: "grad-tiktok",
+      custom: "grad-custom"
+    };
+
+    /* Ejemplos informativos para quienes publiquen su propia app nativa */
+    const AASA_EXAMPLE = `{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAMID1234.com.jheimyd.hub",
+        "paths": ["/*"]
+      }
+    ]
+  }
+}`;
+
+    const ASSETLINKS_EXAMPLE = `[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jheimyd.hub",
+      "sha256_cert_fingerprints": [
+        "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99"
+      ]
+    }
+  }
+]`;
+
+    const STORAGE_KEY = "jheimyd_liquid_glass_profiles_v1";
+
+    /* Estado en memoria */
+    let PROFILES = loadProfiles();
+    let currentProfileId = resolveInitialProfileId();
+    let toastTimer = null;
+
+    function cloneDeep(obj) {
+      return JSON.parse(JSON.stringify(obj));
+    }
+
+    function loadProfiles() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object" && Object.keys(parsed).length > 0) {
+            return parsed;
+          }
+        }
+      } catch (err) {
+        console.warn("No se pudo leer localStorage:", err);
+      }
+      return cloneDeep(DEFAULT_PROFILES);
+    }
+
+    function saveProfiles() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(PROFILES));
+        return true;
+      } catch (err) {
+        showToast("Memoria local llena: el cambio sigue activo en esta sesión. Usa Exportar JSON.");
+        return false;
+      }
+    }
+
+    /* --------------------------------------------------
+       Enrutamiento Hub-and-Spoke (?p=musica o #/musica)
+    -------------------------------------------------- */
+    function resolveInitialProfileId() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const queryProfile = (params.get("p") || "").trim().toLowerCase();
+        if (queryProfile && PROFILES[queryProfile]) return queryProfile;
+
+        const hash = window.location.hash.replace(/^#\/?/, "").trim().toLowerCase();
+        if (hash && PROFILES[hash]) return hash;
+      } catch (_) {}
+      return Object.keys(PROFILES)[0] || "principal";
+    }
+
+    function switchProfile(profileId, updateUrl = true) {
+      if (!PROFILES[profileId]) return;
+      currentProfileId = profileId;
+      if (updateUrl) {
+        try {
+          window.location.hash = `#/${profileId}`;
+        } catch (_) {}
+      }
+      renderPublicView();
+      if (document.getElementById("editorDrawer").classList.contains("open")) {
+        renderEditorFields();
+      }
+    }
+
+    window.addEventListener("hashchange", () => {
+      const hash = window.location.hash.replace(/^#\/?/, "").trim().toLowerCase();
+      if (hash && PROFILES[hash] && hash !== currentProfileId) {
+        switchProfile(hash, false);
+      }
+    });
+
+    /* --------------------------------------------------
+       Enrutador inteligente de Deep Linking
+       Esquemas soportados:
+       - Instagram: instagram://user?username=USUARIO
+       - YouTube:   vnd.youtube://www.youtube.com/@USUARIO
+       - Spotify:   spotify:search:USUARIO (o spotify:artist:ID)
+       - SoundCloud: soundcloud://users:USUARIO
+       - TikTok:    snssdk1233://user/profile/@USUARIO
+       En Android se construye intent:// con S.browser_fallback_url
+       para que Chrome resuelva la app o la web de forma nativa.
+    -------------------------------------------------- */
+    function detectPlatformOS() {
+      const ua = navigator.userAgent || navigator.vendor || window.opera || "";
+      if (/android/i.test(ua)) return "android";
+      if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) return "ios";
+      return "desktop";
+    }
+
+    function buildAndroidIntentUrl(link) {
+      if (!link.deepLink || !link.url) return link.url;
+      const pkg = link.androidPackage ? `;package=${link.androidPackage}` : "";
+      const schemeMatch = link.deepLink.match(/^([a-z0-9.+-]+):(?:\/\/)?(.*)$/i);
+      if (!schemeMatch) return link.url;
+      const scheme = schemeMatch[1];
+      const pathPart = schemeMatch[2] || "";
+      const fallback = encodeURIComponent(link.url);
+      return `intent://${pathPart}#Intent;scheme=${scheme}${pkg};S.browser_fallback_url=${fallback};end`;
+    }
+
+    function openWithDeepLink(link) {
+      const webUrl = (link.url || "").trim();
+      const deepUrl = (link.deepLink || "").trim();
+      const os = detectPlatformOS();
+
+      if (!webUrl) return;
+
+      // En escritorio abrimos directamente la web en pestaña nueva
+      if (os === "desktop" || !deepUrl) {
+        window.open(webUrl, "_blank", "noopener,noreferrer");
+        return;
+      }
+
+      // En móvil intentamos esquema nativo / intent:// con fallback seguro
+      let fallbackTimer = null;
+      const cleanup = () => {
+        if (fallbackTimer) {
+          clearTimeout(fallbackTimer);
+          fallbackTimer = null;
+        }
+        document.removeEventListener("visibilitychange", onVisibility);
+        window.removeEventListener("pagehide", cleanup);
+        window.removeEventListener("blur", cleanup);
+      };
+
+      const onVisibility = () => {
+        if (document.hidden) cleanup();
+      };
+
+      document.addEventListener("visibilitychange", onVisibility);
+      window.addEventListener("pagehide", cleanup);
+      window.addEventListener("blur", cleanup);
+
+      fallbackTimer = setTimeout(() => {
+        cleanup();
+        if (!document.hidden) {
+          window.location.href = webUrl;
+        }
+      }, 950);
+
+      try {
+        if (os === "android" && link.androidPackage) {
+          window.location.href = buildAndroidIntentUrl(link);
+        } else {
+          window.location.href = deepUrl;
+        }
+      } catch (_) {
+        cleanup();
+        window.location.href = webUrl;
+      }
+    }
+
+    /* --------------------------------------------------
+       Ordenamiento: Instagram fijado siempre arriba
+    -------------------------------------------------- */
+    function getSortedLinks(profile) {
+      const list = Array.isArray(profile.links) ? [...profile.links] : [];
+      return list.sort((a, b) => {
+        const aPin = a.pinned ? 1 : 0;
+        const bPin = b.pinned ? 1 : 0;
+        if (aPin !== bPin) return bPin - aPin;
+        return 0;
+      });
+    }
+
+    /* --------------------------------------------------
+       Renderizado de la vista pública
+    -------------------------------------------------- */
+    function renderPublicView() {
+      const profile = PROFILES[currentProfileId];
+      if (!profile) return;
+
+      const pageTitle = profile.name
+        ? (profile.handle && !profile.name.includes(profile.handle) ? `${profile.name} (${profile.handle})` : profile.name)
+        : "Jheimyd";
+      const pageDesc = (profile.bio || "Música, visuales y proyectos digitales.").trim();
+      document.title = pageTitle;
+      const setMetaContent = (selector, value) => {
+        const el = document.querySelector(selector);
+        if (el) el.setAttribute("content", value);
+      };
+      setMetaContent('meta[name="description"]', pageDesc);
+      setMetaContent('meta[property="og:title"]', pageTitle);
+      setMetaContent('meta[property="og:description"]', pageDesc);
+      setMetaContent('meta[name="twitter:title"]', pageTitle);
+      setMetaContent('meta[name="twitter:description"]', pageDesc);
+
+      // Orbes adaptativos según nicho
+      if (Array.isArray(profile.orbs) && profile.orbs.length >= 3) {
+        document.getElementById("orb1").style.background = profile.orbs[0];
+        document.getElementById("orb2").style.background = profile.orbs[1];
+        document.getElementById("orb3").style.background = profile.orbs[2];
+      }
+
+      // Selector de perfiles tipo píldora
+      const switcher = document.getElementById("profileSwitcher");
+      switcher.innerHTML = "";
+      Object.values(PROFILES).forEach((p) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "hub-pill" + (p.id === currentProfileId ? " active" : "");
+        btn.textContent = p.label || p.name || p.id;
+        btn.addEventListener("click", () => switchProfile(p.id, true));
+        switcher.appendChild(btn);
+      });
+
+      // Avatar circular
+      const avatarContainer = document.getElementById("avatarContainer");
+      if (profile.avatar) {
+        avatarContainer.innerHTML = "";
+        const img = document.createElement("img");
+        img.src = profile.avatar;
+        img.alt = profile.name || "Avatar";
+        avatarContainer.appendChild(img);
+      } else {
+        const initial = (profile.name || "J").trim().charAt(0).toUpperCase();
+        avatarContainer.innerHTML = `<div class="avatar-monogram">${escapeHtml(initial)}</div>`;
+      }
+
+      // Cabecera
+      document.getElementById("profileName").textContent = profile.name || "";
+      document.getElementById("profileHandle").textContent = profile.handle || "";
+      const bioEl = document.getElementById("profileBio");
+      bioEl.textContent = profile.bio || "";
+      bioEl.style.display = profile.bio ? "block" : "none";
+
+      // Tarjetas
+      const linksList = document.getElementById("linksList");
+      linksList.innerHTML = "";
+      const sortedLinks = getSortedLinks(profile);
+
+      sortedLinks.forEach((link) => {
+        const a = document.createElement("a");
+        a.className = "link-card liquid-glass";
+        a.href = link.url || "#";
+        a.rel = "noopener noreferrer";
+        a.setAttribute("aria-label", `${link.platform} ${link.handle}`);
+
+        a.addEventListener("click", (e) => {
+          e.preventDefault();
+          openWithDeepLink(link);
+        });
+
+        // Izquierda: miniatura cuadrada redondeada
+        const thumb = document.createElement("div");
+        const gradClass = PLATFORM_GRADIENTS[link.icon] || "grad-custom";
+        thumb.className = `card-thumb ${link.thumb ? "" : gradClass}`;
+        if (link.thumb) {
+          const img = document.createElement("img");
+          img.src = link.thumb;
+          img.alt = link.platform || "Imagen";
+          thumb.appendChild(img);
+        }
+
+        // Centro: plataforma + @usuario
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+        const title = document.createElement("div");
+        title.className = "card-platform";
+        title.textContent = link.platform || "Enlace";
+        const handle = document.createElement("div");
+        handle.className = "card-handle";
+        handle.textContent = link.handle || "";
+        meta.appendChild(title);
+        meta.appendChild(handle);
+
+        // Derecha: logo oficial monocromático/blanco
+        const icon = document.createElement("div");
+        icon.className = "card-icon";
+        icon.innerHTML = PLATFORM_SVGS[link.icon] || PLATFORM_SVGS.custom;
+
+        a.appendChild(thumb);
+        a.appendChild(meta);
+        a.appendChild(icon);
+        linksList.appendChild(a);
+      });
+
+      document.getElementById("hubFooter").textContent = profile.handle || "";
+    }
+
+    /* --------------------------------------------------
+       Panel de Edición Rápida
+    -------------------------------------------------- */
+    function openEditor() {
+      document.getElementById("drawerBackdrop").classList.add("open");
+      const drawer = document.getElementById("editorDrawer");
+      drawer.classList.add("open");
+      drawer.setAttribute("aria-hidden", "false");
+      renderEditorFields();
+    }
+
+    function closeEditor() {
+      document.getElementById("drawerBackdrop").classList.remove("open");
+      const drawer = document.getElementById("editorDrawer");
+      drawer.classList.remove("open");
+      drawer.setAttribute("aria-hidden", "true");
+      document.getElementById("resetConfirmBox").classList.remove("show");
+    }
+
+    function renderEditorFields() {
+      const profile = PROFILES[currentProfileId];
+      if (!profile) return;
+
+      document.getElementById("drawerProfileLabel").textContent =
+        `Perfil activo: ${profile.label || profile.name}`;
+
+      // Avatar preview
+      const avPreview = document.getElementById("editorAvatarPreview");
+      if (profile.avatar) {
+        avPreview.innerHTML = "";
+        const img = document.createElement("img");
+        img.src = profile.avatar;
+        img.alt = "Avatar";
+        avPreview.appendChild(img);
+      } else {
+        avPreview.textContent = (profile.name || "J").trim().charAt(0).toUpperCase();
+      }
+
+      document.getElementById("editName").value = profile.name || "";
+      document.getElementById("editHandle").value = profile.handle || "";
+      document.getElementById("editBio").value = profile.bio || "";
+
+      // Render tarjetas
+      const list = document.getElementById("cardsEditorList");
+      list.innerHTML = "";
+
+      profile.links = getSortedLinks(profile);
+
+      profile.links.forEach((link, idx) => {
+        const item = document.createElement("div");
+        item.className = "card-editor-item";
+
+        const head = document.createElement("div");
+        head.className = "card-editor-head";
+
+        const titleWrap = document.createElement("div");
+        titleWrap.className = "card-editor-title";
+        const preview = document.createElement("div");
+        preview.className = `preview-square ${link.thumb ? "" : (PLATFORM_GRADIENTS[link.icon] || "grad-custom")}`;
+        if (link.thumb) {
+          const im = document.createElement("img");
+          im.src = link.thumb;
+          im.alt = "";
+          preview.appendChild(im);
+        }
+        const nameSpan = document.createElement("span");
+        nameSpan.textContent = link.platform || "Enlace";
+        titleWrap.appendChild(preview);
+        titleWrap.appendChild(nameSpan);
+        if (link.pinned) {
+          const pin = document.createElement("span");
+          pin.className = "pin-badge";
+          pin.textContent = "Fijado";
+          titleWrap.appendChild(pin);
+        }
+
+        const actions = document.createElement("div");
+        actions.style.display = "flex";
+        actions.style.gap = "4px";
+
+        const pinBtn = document.createElement("button");
+        pinBtn.type = "button";
+        pinBtn.className = "btn btn-sm";
+        pinBtn.title = "Fijar arriba";
+        pinBtn.textContent = link.pinned ? "Desfijar" : "Fijar";
+        pinBtn.addEventListener("click", () => {
+          link.pinned = !link.pinned;
+          profile.links = getSortedLinks(profile);
+          saveProfiles();
+          renderPublicView();
+          renderEditorFields();
+        });
+
+        const upBtn = document.createElement("button");
+        upBtn.type = "button";
+        upBtn.className = "btn btn-sm";
+        upBtn.textContent = "↑";
+        upBtn.disabled = idx === 0;
+        upBtn.addEventListener("click", () => {
+          if (idx > 0) {
+            const temp = profile.links[idx - 1];
+            profile.links[idx - 1] = profile.links[idx];
+            profile.links[idx] = temp;
+            saveProfiles();
+            renderPublicView();
+            renderEditorFields();
+          }
+        });
+
+        const downBtn = document.createElement("button");
+        downBtn.type = "button";
+        downBtn.className = "btn btn-sm";
+        downBtn.textContent = "↓";
+        downBtn.disabled = idx === profile.links.length - 1;
+        downBtn.addEventListener("click", () => {
+          if (idx < profile.links.length - 1) {
+            const temp = profile.links[idx + 1];
+            profile.links[idx + 1] = profile.links[idx];
+            profile.links[idx] = temp;
+            saveProfiles();
+            renderPublicView();
+            renderEditorFields();
+          }
+        });
+
+        const delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.className = "btn btn-sm btn-danger";
+        delBtn.textContent = "×";
+        delBtn.title = "Eliminar tarjeta";
+        delBtn.addEventListener("click", () => {
+          profile.links.splice(idx, 1);
+          saveProfiles();
+          renderPublicView();
+          renderEditorFields();
+        });
+
+        actions.appendChild(pinBtn);
+        actions.appendChild(upBtn);
+        actions.appendChild(downBtn);
+        actions.appendChild(delBtn);
+
+        head.appendChild(titleWrap);
+        head.appendChild(actions);
+
+        // Miniatura upload
+        const mediaRow = document.createElement("div");
+        mediaRow.className = "btn-row";
+        const fileInput = document.createElement("input");
+        fileInput.type = "file";
+        fileInput.className = "hidden-file";
+        fileInput.accept = "image/gif,image/png,image/jpeg,image/webp";
+        fileInput.addEventListener("change", (ev) => {
+          const file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+          readFileAsDataUrl(file, (dataUrl) => {
+            link.thumb = dataUrl;
+            saveProfiles();
+            renderPublicView();
+            renderEditorFields();
+          });
+        });
+
+        const uploadBtn = document.createElement("button");
+        uploadBtn.type = "button";
+        uploadBtn.className = "btn btn-sm";
+        uploadBtn.textContent = "Subir imagen / GIF";
+        uploadBtn.addEventListener("click", () => fileInput.click());
+        mediaRow.appendChild(uploadBtn);
+
+        if (link.thumb) {
+          const clearThumb = document.createElement("button");
+          clearThumb.type = "button";
+          clearThumb.className = "btn btn-sm";
+          clearThumb.textContent = "Quitar miniatura";
+          clearThumb.addEventListener("click", () => {
+            link.thumb = "";
+            saveProfiles();
+            renderPublicView();
+            renderEditorFields();
+          });
+          mediaRow.appendChild(clearThumb);
+        }
+        mediaRow.appendChild(fileInput);
+
+        // Campos
+        const grid1 = document.createElement("div");
+        grid1.className = "field-grid-2";
+
+        const platField = createInputField("Plataforma", link.platform, "text", (val) => {
+          link.platform = val;
+          nameSpan.textContent = val || "Enlace";
+          saveProfiles();
+          renderPublicView();
+        });
+
+        const handleField = createInputField("@usuario", link.handle, "text", (val) => {
+          link.handle = val;
+          saveProfiles();
+          renderPublicView();
+        });
+
+        grid1.appendChild(platField);
+        grid1.appendChild(handleField);
+
+        const iconField = document.createElement("div");
+        iconField.className = "field";
+        const iconLabel = document.createElement("label");
+        iconLabel.textContent = "Logo / Estilo";
+        const select = document.createElement("select");
+        [
+          ["instagram", "Instagram"],
+          ["youtube", "YouTube"],
+          ["spotify", "Spotify"],
+          ["soundcloud", "SoundCloud"],
+          ["tiktok", "TikTok"],
+          ["custom", "Enlace genérico"]
+        ].forEach(([val, text]) => {
+          const opt = document.createElement("option");
+          opt.value = val;
+          opt.textContent = text;
+          if (link.icon === val) opt.selected = true;
+          select.appendChild(opt);
+        });
+        select.addEventListener("change", (ev) => {
+          link.icon = ev.target.value;
+          saveProfiles();
+          renderPublicView();
+          renderEditorFields();
+        });
+        iconField.appendChild(iconLabel);
+        iconField.appendChild(select);
+
+        const urlField = createInputField("URL web", link.url, "url", (val) => {
+          link.url = val;
+          saveProfiles();
+          renderPublicView();
+        });
+
+        const deepField = createInputField("Deep link (app)", link.deepLink, "text", (val) => {
+          link.deepLink = val;
+          saveProfiles();
+        });
+
+        item.appendChild(head);
+        item.appendChild(mediaRow);
+        item.appendChild(grid1);
+        item.appendChild(iconField);
+        item.appendChild(urlField);
+        item.appendChild(deepField);
+
+        list.appendChild(item);
+      });
+    }
+
+    function createInputField(labelText, initialValue, type, onInput) {
+      const wrap = document.createElement("div");
+      wrap.className = "field";
+      const label = document.createElement("label");
+      label.textContent = labelText;
+      const input = document.createElement("input");
+      input.type = type;
+      input.value = initialValue || "";
+      input.addEventListener("input", (ev) => onInput(ev.target.value));
+      wrap.appendChild(label);
+      wrap.appendChild(input);
+      return wrap;
+    }
+
+    function readFileAsDataUrl(file, callback) {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        if (typeof e.target.result === "string") {
+          callback(e.target.result);
+        }
+      };
+      reader.onerror = () => {
+        showToast("No se pudo leer el archivo seleccionado.");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (_) {
+        showToast("No se pudo copiar automáticamente.");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      el.textContent = message;
+      el.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[m]));
+    }
+
+    /* --------------------------------------------------
+       Inicialización de eventos
+    -------------------------------------------------- */
+    document.getElementById("openEditorBtn").addEventListener("click", openEditor);
+    document.getElementById("closeEditorBtn").addEventListener("click", closeEditor);
+    document.getElementById("drawerBackdrop").addEventListener("click", closeEditor);
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeEditor();
+    });
+
+    // Pestañas del panel
+    document.querySelectorAll(".drawer-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".drawer-tab").forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        const target = tab.dataset.tab;
+        document.getElementById("tabProfile").style.display = target === "profile" ? "flex" : "none";
+        document.getElementById("tabDeeplink").style.display = target === "deeplink" ? "flex" : "none";
+      });
+    });
+
+    // Edición de perfil en tiempo real
+    document.getElementById("editName").addEventListener("input", (e) => {
+      PROFILES[currentProfileId].name = e.target.value;
+      saveProfiles();
+      renderPublicView();
+      if (!PROFILES[currentProfileId].avatar) {
+        document.getElementById("editorAvatarPreview").textContent =
+          (e.target.value || "J").trim().charAt(0).toUpperCase();
+      }
+    });
+
+    document.getElementById("editHandle").addEventListener("input", (e) => {
+      PROFILES[currentProfileId].handle = e.target.value;
+      saveProfiles();
+      renderPublicView();
+    });
+
+    document.getElementById("editBio").addEventListener("input", (e) => {
+      PROFILES[currentProfileId].bio = e.target.value;
+      saveProfiles();
+      renderPublicView();
+    });
+
+    // Avatar upload / clear
+    const avatarInput = document.getElementById("avatarFileInput");
+    document.getElementById("uploadAvatarBtn").addEventListener("click", () => avatarInput.click());
+    avatarInput.addEventListener("change", (ev) => {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      readFileAsDataUrl(file, (dataUrl) => {
+        PROFILES[currentProfileId].avatar = dataUrl;
+        saveProfiles();
+        renderPublicView();
+        renderEditorFields();
+      });
+      ev.target.value = "";
+    });
+
+    document.getElementById("clearAvatarBtn").addEventListener("click", () => {
+      PROFILES[currentProfileId].avatar = "";
+      saveProfiles();
+      renderPublicView();
+      renderEditorFields();
+    });
+
+    // Añadir nueva tarjeta
+    document.getElementById("addCardBtn").addEventListener("click", () => {
+      const profile = PROFILES[currentProfileId];
+      profile.links.push({
+        id: "link-" + Date.now(),
+        platform: "Nueva plataforma",
+        handle: profile.handle || "@Jheimyd",
+        icon: "custom",
+        url: "https://instagram.com/Jheimyd",
+        deepLink: "",
+        androidPackage: "",
+        thumb: "",
+        pinned: false
+      });
+      saveProfiles();
+      renderPublicView();
+      renderEditorFields();
+    });
+
+    // Exportar / Descargar JSON
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      const json = JSON.stringify(PROFILES, null, 2);
+      copyText(json, "JSON copiado al portapapeles.");
+    });
+
+    document.getElementById("downloadJsonBtn").addEventListener("click", () => {
+      const json = JSON.stringify(PROFILES, null, 2);
+      const blob = new Blob([json], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "profiles.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Archivo profiles.json descargado.");
+    });
+
+    // Restaurar (confirmación inline, sin confirm() nativo)
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      document.getElementById("resetConfirmBox").classList.add("show");
+    });
+
+    document.getElementById("confirmResetNo").addEventListener("click", () => {
+      document.getElementById("resetConfirmBox").classList.remove("show");
+    });
+
+    document.getElementById("confirmResetYes").addEventListener("click", () => {
+      PROFILES = cloneDeep(DEFAULT_PROFILES);
+      try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+      if (!PROFILES[currentProfileId]) currentProfileId = "principal";
+      document.getElementById("resetConfirmBox").classList.remove("show");
+      renderPublicView();
+      renderEditorFields();
+      showToast("Configuración original restaurada.");
+    });
+
+    // Ejemplos App Links
+    document.getElementById("aasaCode").textContent = AASA_EXAMPLE;
+    document.getElementById("assetlinksCode").textContent = ASSETLINKS_EXAMPLE;
+    document.getElementById("copyAasaBtn").addEventListener("click", () => {
+      copyText(AASA_EXAMPLE, "apple-app-site-association copiado.");
+    });
+    document.getElementById("copyAssetlinksBtn").addEventListener("click", () => {
+      copyText(ASSETLINKS_EXAMPLE, "assetlinks.json copiado.");
+    });
+
+    // Primer renderizado
+    renderPublicView();
+  </script>
+</body>
+</html>

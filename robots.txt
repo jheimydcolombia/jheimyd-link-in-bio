@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jheimydcolombia.github.io/jheimyd-link-in-bio/sitemap.xml

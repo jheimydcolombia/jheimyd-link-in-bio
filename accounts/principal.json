@@ -1,0 +1,70 @@
+{
+  "id": "principal",
+  "label": "Principal",
+  "name": "Jheimyd",
+  "handle": "@Jheimyd",
+  "bio": "Música, visuales y proyectos digitales.",
+  "avatar": "",
+  "orbs": [
+    "radial-gradient(circle, #ff3cac 0%, #784ba0 55%, transparent 75%)",
+    "radial-gradient(circle, #2b86c5 0%, #1db954 55%, transparent 75%)",
+    "radial-gradient(circle, #ff7e5f 0%, #6a11cb 60%, transparent 78%)"
+  ],
+  "links": [
+    {
+      "id": "ig-main",
+      "platform": "Instagram",
+      "handle": "@Jheimyd",
+      "icon": "instagram",
+      "url": "https://instagram.com/Jheimyd",
+      "deepLink": "instagram://user?username=Jheimyd",
+      "androidPackage": "com.instagram.android",
+      "thumb": "",
+      "pinned": true
+    },
+    {
+      "id": "yt-main",
+      "platform": "YouTube",
+      "handle": "@Jheimyd",
+      "icon": "youtube",
+      "url": "https://youtube.com/@Jheimyd",
+      "deepLink": "vnd.youtube://www.youtube.com/@Jheimyd",
+      "androidPackage": "com.google.android.youtube",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "sp-main",
+      "platform": "Spotify",
+      "handle": "@Jheimyd",
+      "icon": "spotify",
+      "url": "https://open.spotify.com/search/Jheimyd",
+      "deepLink": "spotify:search:Jheimyd",
+      "androidPackage": "com.spotify.music",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "sc-main",
+      "platform": "SoundCloud",
+      "handle": "@Jheimyd",
+      "icon": "soundcloud",
+      "url": "https://soundcloud.com/jheimyd",
+      "deepLink": "soundcloud://users:jheimyd",
+      "androidPackage": "com.soundcloud.android",
+      "thumb": "",
+      "pinned": false
+    },
+    {
+      "id": "tt-main",
+      "platform": "TikTok",
+      "handle": "@Jheimyd",
+      "icon": "tiktok",
+      "url": "https://www.tiktok.com/@Jheimyd",
+      "deepLink": "snssdk1233://user/profile/@Jheimyd",
+      "androidPackage": "com.zhiliaoapp.musically",
+      "thumb": "",
+      "pinned": false
+    }
+  ]
+}
