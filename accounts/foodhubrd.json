@@ -18,19 +18,6 @@
       "pinned": false,
       "deepLink": "",
       "androidPackage": ""
-    },
-    {
-      "id": "gmail-foodhubrd",
-      "platform": "Gmail",
-      "handle": "@foodhubrd",
-      "url": "mailto:jheimydfoodhub@gmail.com",
-      "icon": "custom",
-      "description": "Gmail · proyectos",
-      "featured": false,
-      "thumb": "assets/gifs/gmail-foodhubrd.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
     }
   ]
 }
