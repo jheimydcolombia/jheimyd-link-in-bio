@@ -18,19 +18,6 @@
       "pinned": false,
       "deepLink": "",
       "androidPackage": ""
-    },
-    {
-      "id": "gmail-perreoanden",
-      "platform": "Gmail",
-      "handle": "@perreoanden",
-      "url": "mailto:jheimyd2@gmail.com",
-      "icon": "custom",
-      "description": "Gmail · música",
-      "featured": false,
-      "thumb": "assets/gifs/gmail-perreoanden.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
     }
   ]
 }
