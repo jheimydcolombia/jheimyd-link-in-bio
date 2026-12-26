@@ -70,19 +70,6 @@
       "pinned": false,
       "deepLink": "",
       "androidPackage": ""
-    },
-    {
-      "id": "gmail-jheimyd",
-      "platform": "Gmail",
-      "handle": "@Jheimyd",
-      "url": "mailto:jheimydcolombia@gmail.com",
-      "icon": "custom",
-      "description": "Gmail · hub principal",
-      "featured": false,
-      "thumb": "assets/gifs/gmail-jheimyd.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
     }
   ]
 }
