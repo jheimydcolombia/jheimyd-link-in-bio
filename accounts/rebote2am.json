@@ -18,19 +18,6 @@
       "pinned": false,
       "deepLink": "",
       "androidPackage": ""
-    },
-    {
-      "id": "gmail-rebote2am",
-      "platform": "Gmail",
-      "handle": "@rebote2am",
-      "url": "mailto:jheimydcolombia@gmail.com",
-      "icon": "custom",
-      "description": "Gmail · @rebote2am",
-      "featured": false,
-      "thumb": "assets/gifs/gmail-rebote2am.gif",
-      "pinned": false,
-      "deepLink": "",
-      "androidPackage": ""
     }
-  ]
+  ]    
 }
